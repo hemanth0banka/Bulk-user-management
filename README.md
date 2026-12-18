@@ -1,5 +1,7 @@
 # Bulk User Management API
 
+![CI](https://github.com/hemanth0banka/Bulk-user-manaqgement/actions/workflows/ci.yml/badge.svg)
+
 ## Overview
 
 This project is a backend assessment implementation of a **Bulk User Management System** built using **Node.js, Express, and MongoDB**. It supports efficient bulk user creation and bulk updates while handling partial failures gracefully.
